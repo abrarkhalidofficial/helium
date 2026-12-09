@@ -14,5 +14,4 @@ __pycache__/
 
 # Ignore generated resources
 /resources/generated
-config.bat
 node_modules
